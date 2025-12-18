@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    
+    <!-- Primary Colors - Main app theme colors -->
+    <color name="primary_green">#4CAF50</color>        <!-- Main brand color, used in toolbar, buttons -->
+    <color name="primary_green_dark">#388E3C</color>   <!-- Darker shade for pressed states -->
+    <color name="primary_light">#C8E6C9</color>        <!-- Light shade for backgrounds, highlights -->
+
+    <!-- Accent Colors - Used for highlights, charts, status indicators -->
+    <color name="accent_blue">#2196F3</color>          <!-- Used in charts, hydration features -->
+    <color name="accent_teal">#009688</color>          <!-- Used in calendar, mood features -->
+    <color name="accent_purple">#9C27B0</color>        <!-- Used in habit tracking -->
+    <color name="accent_orange">#FF9800</color>        <!-- Used in warnings, trends -->
+    <color name="accent_red">#F44336</color>           <!-- Used in errors, alerts -->
+    
+    <!-- Primary Colors for Four Boxes -->
+    <color name="primary_blue">#2196F3</color>         <!-- Used in hydration box -->
+    <color name="primary_purple">#9C27B0</color>       <!-- Used in sleep box -->
+    <color name="primary_orange">#FF9800</color>       <!-- Used in clear data button -->
+
+    <!-- Background Colors - Used throughout layouts -->
+    <color name="background_light">#F5F5F5</color>     <!-- Main app background -->
+    <color name="background_light_gray">#E0E0E0</color> <!-- Card backgrounds, dividers -->
+    <color name="background_gray">#F5F5F5</color>      <!-- Alternative background -->
+    <color name="background_white">#FFFFFF</color>     <!-- Card backgrounds, content areas -->
+    <color name="background_dark">#2C2C2C</color>      <!-- Dark theme background -->
+    <color name="background_gradient_start">#E8F5E8</color> <!-- Gradient start color -->
+    <color name="background_gradient_end">#F1F8E9</color>   <!-- Gradient end color -->
+
+    <!-- Text Colors - Used for all text elements -->
+    <color name="text_primary">#212121</color>         <!-- Main text color, headings -->
+    <color name="text_secondary">#757575</color>       <!-- Secondary text, descriptions -->
+    <color name="text_hint">#BDBDBD</color>            <!-- Placeholder text, hints -->
+    <color name="text_white">#FFFFFF</color>           <!-- White text on dark backgrounds -->
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Button Colors -->
+    <color name="button_primary">#4CAF50</color>
+    <color name="button_secondary">#E0E0E0</color>
+
+    <!-- Error and Success -->
+    <color name="error_red">#F44336</color>
+    <color name="success_green">#4CAF50</color>
+    
+    <!-- Shadow Colors -->
+    <color name="shadow_color">#40000000</color>
+    
+    <!-- Additional Colors for Hydration -->
+    <color name="primary_color">#4CAF50</color>
+    <color name="background_primary">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="progress_track">#E0E0E0</color>
+    
+    <!-- Creative UI Colors -->
+    <color name="creative_primary">#667eea</color>
+    <color name="creative_secondary">#764ba2</color>
+    <color name="creative_accent">#f093fb</color>
+    <color name="creative_success">#4facfe</color>
+    <color name="creative_warning">#ff9a9e</color>
+    <color name="creative_info">#a8edea</color>
+    <color name="creative_danger">#ff6b6b</color>
+    <color name="creative_light">#f8f9ff</color>
+    <color name="creative_dark">#2c3e50</color>
+    <color name="creative_gradient_start">#667eea</color>
+    <color name="creative_gradient_end">#764ba2</color>
+    <color name="creative_gradient_accent">#f093fb</color>
+    
+    <!-- Legacy Colors (Keep for compatibility) -->
+    <color name="light_gray">#F5F5F5</color>
+    <color name="medium_gray">#E0E0E0</color>
+    <color name="dark_gray">#757575</color>
+    <color name="progress_track_gray">#E0E0E0</color>
+    <color name="card_shadow">#1A000000</color>
+</resources>

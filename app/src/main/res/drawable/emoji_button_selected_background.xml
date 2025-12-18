@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    
+    <!-- Background color for selected state -->
+    <solid android:color="@color/primary_green" />
+    
+    <!-- Stroke (border) for selected state -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/primary_green_dark" />
+    
+    <!-- Corner radius -->
+    <corners android:radius="16dp" />
+    
+</shape>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    MindWell App AndroidManifest.xml - App configuration and component declarations
+    
+    CONNECTIONS:
+    - App Identity: Uses app_name from res/values/strings.xml
+    - Icons: ic_launcher, ic_launcher_round from res/mipmap/
+    - Theme: Uses Base.Theme.MIndWell from res/values/themes.xml
+    - Activities: Declares all app activities and their properties
+    - Permissions: Defines required permissions for notifications and alarms
+    - Receivers: Declares broadcast receivers for widgets and reminders
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Notification permissions - Required for reminder notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Base.Theme.MIndWell">
+        
+        <!-- Launch Screen - Entry point of the app -->
+        <activity
+            android:name=".LaunchScreen"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Sign Up Activity - User registration -->
+        <activity
+            android:name=".SignUp"
+            android:exported="false" />
+            
+        <!-- Login Activity - User authentication -->
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+            
+        <!-- Access Screen - Login/Signup selection -->
+        <activity
+            android:name=".AccessScreen"
+            android:exported="false" />
+            
+        <!-- Main Activity - Central hub with fragments -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+            
+        <!-- Widget Provider - Home screen widget functionality -->
+        <receiver android:name=".widget.MindWellWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.example.mindwell.UPDATE_WIDGET" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider"
+                android:resource="@xml/mindwell_widget_info" />
+        </receiver>
+        
+        <!-- Reminder Receiver - Handles scheduled reminder notifications -->
+        <receiver android:name=".utils.ReminderReceiver"
+            android:exported="false" />
+        
+    </application>
+
+</manifest>

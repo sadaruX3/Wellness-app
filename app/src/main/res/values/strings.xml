@@ -1,0 +1,107 @@
+<resources>
+
+    
+    <!-- App Identity -->
+    <string name="app_name">MindWell</string>
+
+    <!-- Launch Screen - Used by LaunchScreen.kt -->
+    <string name="app_tagline">Your Journey to Wellness</string>
+    <string name="loading">Loading...</string>
+
+    <!-- Access Screen - Used by AccessScreen.kt -->
+    <string name="welcome_title">Welcome to MindWell</string>
+    <string name="welcome_subtitle">Log your mood, stay hydrated, and track your wellness</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_signup">Sign Up</string>
+
+    <!-- Login Screen - Used by Login.kt -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue your wellness journey</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="dont_have_account">Don\'t have an account? Sign up</string>
+
+    <!-- Sign Up Screen - Used by SignUp.kt -->
+    <string name="signup_title">Join MindWell</string>
+    <string name="signup_subtitle">Create your account and start your wellness journey</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="terms_privacy">By signing up, you agree to our Terms &amp; Privacy Policy</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    
+    <!-- Profile Section -->
+    <string name="profile_information">Profile Information</string>
+    <string name="phone_hint">Phone Number (Optional)</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="profile_name">Name</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_phone">Phone</string>
+    <string name="profile_wellness_score">Wellness Score</string>
+    <string name="profile_streak">Current Streak</string>
+    <string name="profile_goals_achieved">Goals Achieved</string>
+    
+    <!-- Edit Profile Dialog -->
+    <string name="tap_to_edit_photo">Tap to edit photo</string>
+    <string name="wellness_goals">Wellness Goals</string>
+    <string name="daily_steps_goal">Daily Steps Goal</string>
+    <string name="daily_water_goal">Daily Water Intake (glasses)</string>
+    <string name="daily_sleep_goal">Daily Sleep Hours</string>
+    <string name="daily_exercise_goal">Daily Exercise (minutes)</string>
+    <string name="daily_meditation_goal">Daily Meditation (minutes)</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_changes">Save</string>
+    <string name="profile_updated">Profile updated successfully! ✨</string>
+    <string name="photo_selection">Photo selection coming soon!</string>
+
+    <!-- Common -->
+    <string name="continue_text">Continue</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_hydration">Hydration</string>
+    <string name="nav_habit">Habit</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Hydration -->
+    <string name="hydration">Hydration</string>
+    
+    <!-- Habit Tracker -->
+    <string name="habit_tracker">Habit Tracker</string>
+    
+
+    <!-- Home Fragment -->
+    <string name="welcome_user">Welcome back!</string>
+    <string name="mood_check">How are you feeling?</string>
+    <string name="save">Save</string>
+    
+    <!-- Reminder Strings -->
+
+    <string name="reminders">Reminders</string>
+    <string name="reminder_title">Reminder Title</string>
+    <string name="reminder_description">Description (optional)</string>
+    <string name="reminder_time">Time</string>
+    <string name="reminder_repeat">Repeat</string>
+    <string name="no_repeat">No repeat</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+
+    <!-- Calendar Fragment -->
+    <string name="mood_journal">Mood Journal</string>
+    <string name="select_date">Select a date to view mood entries</string>
+
+    <!-- Settings Fragment -->
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="reminder_interval">Reminder Interval</string>
+    <string name="about">About</string>
+    <string name="version">Version 1.0</string>
+    <string name="log_mood">ADD MOOD</string>
+    <string name="add_reminder">ADD REMINDER</string>
+    <string name="delete">🗑️ Delete</string>
+</resources>

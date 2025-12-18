@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 
+        MindWell App Themes Resource File
+        
+        CONNECTIONS:
+        - Used by: AndroidManifest.xml (android:theme="@style/Base.Theme.MIndWell")
+        - Colors: References colors from res/values/colors.xml
+        - Material Design: Extends MaterialComponents theme
+        - Activities: Applied to all activities in the app
+    -->
+    
+    <!-- Base application theme - Main theme for the entire app -->
+    <style name="Base.Theme.MIndWell" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 
+            Customize your light theme here.
+            Uses Material Design components with Day/Night support
+            NoActionBar: We use custom toolbar in MainActivity
+        -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <!-- Main app theme - Applied to all activities -->
+    <style name="Theme.MIndWell" parent="Base.Theme.MIndWell" />
+</resources>
